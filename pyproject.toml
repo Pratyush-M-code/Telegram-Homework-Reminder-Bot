@@ -1,0 +1,19 @@
+[project]
+name = "ai-coursework"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Pratyush M", email = "pratyush.m110@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "aiogram>=3.34.0",
+]
+
+[project.scripts]
+ai-coursework = "ai_coursework:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
