@@ -9,7 +9,10 @@ authors = [
 requires-python = ">=3.14"
 dependencies = [
     "aiogram>=3.34.0",
+    "aiosqlite>=0.22.1",
+    "alembic>=1.20.1",
     "pydantic-settings>=2.16.3",
+    "sqlalchemy>=2.1.9",
     "structlog>=26.1.0",
 ]
 
