@@ -19,6 +19,7 @@ class LogRenderer(StrEnum):
 
 class BotConfig(BaseModel):
     token: SecretStr
+    public_channel_id: int
 
 
 class LogConfig(BaseModel):
@@ -51,7 +52,6 @@ class Settings(BaseSettings):
     bot: BotConfig
     logs: LogConfig
 
-
     model_config = SettingsConfigDict(
         env_nested_delimiter="__",
         extra="ignore",
@@ -71,7 +71,3 @@ class Settings(BaseSettings):
             env_settings,
             TomlConfigSettingsSource(settings_cls),
         )
-
-class BotConfig(BaseModel):
-    token: SecretStr
-    public_channel_id: int
