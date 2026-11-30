@@ -71,3 +71,7 @@ class Settings(BaseSettings):
             env_settings,
             TomlConfigSettingsSource(settings_cls),
         )
+
+class BotConfig(BaseModel):
+    token: SecretStr
+    public_channel_id: int

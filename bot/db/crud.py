@@ -24,7 +24,7 @@ async def add_homework(subject:str, task:str, specific:str, due_date:datetime,ad
 async def get_pending_homework() -> list[HomeworkItem]:
     async with async_session() as session:
         result = await session.execute( select( HomeworkItem ).where( HomeworkItem.done.is_(False)))
-        return list(result.scalars().all)
+        return list(result.scalars().all())
 
 
 async def mark_done(item_id: int) -> bool:
