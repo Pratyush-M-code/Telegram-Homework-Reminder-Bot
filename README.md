@@ -43,23 +43,32 @@ uv sync
 
 If the bot isn't responding in the Telegram chat (eg. nest is down), you can run it yourself:
 
-1. Followed Installation above.
+- Followed Installation above.
 
-2. Create a setting.toml file in the project root with your own bot token and public group chat ID.
+- Create a setting.toml file in the project root with your own bot token and public group chat ID.
 
-3. Run database migrations:
+- Run database migrations:
 
 ```bash
 uv run alembic upgrade head
 ```
 
-1. Start the bot:
+- Start the bot:
 
 ```bash
 uv run python -m bot
 ```
 
-1. Leave the terminal window open Closing it stops the bot.
+- Leave the terminal window open Closing it stops the bot.
+
+## Running from release
+
+- Download v1 and extract zip from the Releases page.
+- Install uv.
+- From inside the extracted folder, install dependencies:
+  1. bash
+  2. uv sync
+- Editing setting.toml alone is not enough to run the bot — you still need to create the database. Follow steps 2–5 under Running Locally above (create setting.toml, run migrations, then start the bot).
 
 ## License
 
