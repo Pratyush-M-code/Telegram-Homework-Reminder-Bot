@@ -52,7 +52,7 @@ async def add_homework_handler(message: Message, command: CommandObject) -> None
 @router.message(Command("done"))
 async def done_handler(message: Message, command: CommandObject) -> None:
     if command.args is None or not command.args.strip().isdigit():
-        await message.aswer("Usage: /done <id> (id from the /list)")
+        await message.answer("Usage: /done <id> (id from the /list)")
         return
 
     item_id = int(command.args.strip())
