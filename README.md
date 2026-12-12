@@ -11,6 +11,7 @@ This is project is made for my personal groups on telegram to remind us all to f
 
 ## Features
 
+- All of these fuctions are made by me
 - /add subject task-type specifics due-date
   - To add homework items
 - /list
@@ -19,6 +20,8 @@ This is project is made for my personal groups on telegram to remind us all to f
   - To mark homework done
 - Scheduled reminders.
 - Fun message Responses t0 (die/gn)
+
+- Used this documentation as a tutorial [See it here!](https://github.com/MasterGroosha/aiogram-3-guide/tree/master/code/01_quickstart/bot)
 
 ### Tech Stack
 
@@ -69,6 +72,8 @@ uv run python -m bot
   1. bash
   2. uv sync
 - Editing setting.toml alone is not enough to run the bot — you still need to create the database. Follow steps 2–5 under Running Locally above (create setting.toml, run migrations, then start the bot).
+
+!["Screenshoot"](image.png)
 
 ## License
 
